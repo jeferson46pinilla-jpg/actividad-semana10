@@ -1,0 +1,14 @@
+1* Como veedor quiero registrar observaciones sobre una obra comunitaria 
+para documentar posibles irregularidades.
+
+2* Como líder comunitario quiero recibir notificaciones de nuevos casos
+ para actuar con rapidez.
+
+3* Como integrante del equipo quiero filtrar los casos por estado para
+ organizar mejor el seguimiento.
+
+4* Como ciudadano quiero consultar el avance de una denuncia para
+ conocer su respuesta.
+
+5* Como administrador quiero generar un informe de los casos atendidos
+ para presentar resultados a la comunidad.

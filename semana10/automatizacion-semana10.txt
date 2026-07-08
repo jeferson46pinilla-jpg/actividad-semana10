@@ -1,0 +1,11 @@
+¿Qué evento activa el flujo?
+Evento:se registra un nuevo informe en el sistema.
+Acción:n8n envía una notificación automática a Telegram.
+
+¿Qué mensaje se enviaría a Telegram?
+Mensaje:"Nuevo informe recibido. Por favor revise el sistema".
+
+¿Qué información no debería enviarse por seguridad?
+Información que no debe enviarse: nombres completos, documentos de
+ identidad, direcciones, teléfonos, claves ni otros datos sensibles por 
+ seguridad.

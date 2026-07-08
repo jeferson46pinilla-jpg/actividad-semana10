@@ -1,0 +1,12 @@
+Las 2 tareas que haría primero son registrar una incidencia y recibir una 
+alerta cuando se cree un nuevo reporte.
+Las harían primero porque permiten que el caso quede guardado desde el inicio
+ y que el equipo se ingrese rápidamente para darle seguimiento.
+Eso ayuda a no perder información importante ya reaccionar más rápido ante
+ los problemas de la comunidad.
+
+Para mí, una tarea está “terminada” cuando funciona correctamente, fue probada
+ y quedó registrada en Git.
+También debe verse claro y lista para ser usado por el equipo o la comunidad.
+Si cumple esos criterios, entonces puedo decir que la tarea quedó realmente
+ terminada.
